@@ -1,6 +1,4 @@
-# Androidify on Android
 
-![androidify banner](/art/androidify_banner.webp)
 
 The Android bot is a beloved mascot for Android users and developers, with previous versions of the
 bot builder being very popular - we decided that this year we’d rebuild the bot maker from the
@@ -14,7 +12,7 @@ model, but we've been working on a fine-tuned model that's trained specifically 
 that make the Android bot cute and fun; we'll share that version later this summer. In the meantime,
 don't be surprised if the sample app puts out some interesting looking examples!
 
-For the full blog post on app, [read here](https://android-developers.googleblog.com/2025/05/androidify-building-ai-driven-experiences-jetpack-compose-gemini-camerax.html). 
+F 
 
 ## Under the hood
 The app combines a variety of different Google technologies, such as:
@@ -26,36 +24,16 @@ The app combines a variety of different Google technologies, such as:
 ## Setup and installation
 
 1. Clone the repository.
-2. Create a [Firebase project](https://firebase.google.com/products/firebase-ai-logic) and
+2. Create a [Firebase projecoducts/firebase-ai-logic) and
    generate a `google-services.json` file.
    Place the file in the app folder: `app/google-services.json`. Be sure to enable [Vertex AI API](https://console.cloud.google.com/apis/library/aiplatform.googleapis.com).
-   Ensure to also enable [AppCheck](https://console.firebase.google.com/project/_/appcheck) on your Firebase project to prevent API abuse.
+   Ensure to also enable [Ape.google.com/project/_/appcheck) on your Firebase project to prevent API abuse.
 3. This project makes use of remote config on Firebase. In [`remote_config_defaults.xml`](core/network/src/main/res/xml/remote_config_defaults.xml), update the value of [`use_imagen`](core/network/src/main/res/xml/remote_config_defaults.xml#L40) to `true`, then import the [Firebase Remote config](https://firebase.google.com/docs/remote-config) settings from 
-   [`remote_config_defaults.xml`](core/network/src/main/res/xml/remote_config_defaults.xml).
+   [`remote_config_defaulemote_config_defaults.xml).
    - Navigate to your Firebase project console.
    - In the left-hand menu, under the "Run" section, select "Remote Config".
    - Click on the "Upload template" button.
    - Browse and select the `[setup/remote_config_defaults.json](setup/remote_config_defaults.json)` file from your local repository.
    - Click "Publish" to apply the settings.
-4. If you'd like to change the font that the app renders with, an optional spec can be placed in
-   `~/.gradle/gradle.properties` file:
-
-```properties
-fontName="Roboto Flex"
-```
-
-For Googlers, get this info from go/androidify-api-setup
-
-## Availability
-Due to the background vibe feature using 
-`gemini-2.0-flash-preview-image-generation`, its not currently supported in a number of countries in Europe, Middle East & Africa.
-See [this](https://ai.google.dev/gemini-api/docs/models#gemini-2.0-flash-preview-image-generation) doc for more information. 
-
-## Contributing
-
-See [Contributing](CONTRIBUTING.md).
-
-## License
-
-Androidify 2.0 is licensed under the [Apache License 2.0](LICENSE). See the `LICENSE` file for
+4. If you'd like to change the fo
 details.
